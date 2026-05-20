@@ -1,0 +1,18 @@
+{
+  "status": "calibrated",
+  "unified_auc": 0.9056,
+  "mean_sensitivity": 0.6972,
+  "mean_specificity": 0.9037,
+  "class_distributions": {
+    "2": 48,
+    "0": 40,
+    "3": 38,
+    "1": 36
+  },
+  "feature_importances": {
+    "Age": 0.1885,
+    "Sex": 0.039,
+    "MMSE": 0.4118,
+    "UPDRS_III": 0.3607
+  }
+}
